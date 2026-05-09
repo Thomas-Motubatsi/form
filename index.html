@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apply Now</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-bg"></div>
+  <main class="content">
+    <section class="hero glass-card">
+      <div class="hero-copy">
+        <p class="eyebrow">Join our team</p>
+        <h1>Apply Today</h1>
+        <p>Start your journey with a simple form. Click below to open the application and submit your details.</p>
+        <button id="openFormBtn" class="button">Open Application</button>
+      </div>
+      <div class="hero-preview">
+        <div class="preview-card">Your future begins here.</div>
+      </div>
+    </section>
+
+    <section id="applicationSection" class="form-section glass-card hidden">
+      <h2>Application Form</h2>
+      <p>Fill in your details and submit to complete the application.</p>
+      <form id="applyForm">
+        <div class="field-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required placeholder="Jane Doe" />
+        </div>
+        <div class="field-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required placeholder="jane@example.com" />
+        </div>
+        <div class="field-group">
+          <label for="position">Position</label>
+          <select id="position" name="position">
+            <option value="frontend">Frontend Developer</option>
+            <option value="backend">Backend Developer</option>
+            <option value="design">UI/UX Designer</option>
+            <option value="marketing">Marketing Specialist</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="message">Why do you want to join?</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us why this role excites you."></textarea>
+        </div>
+        <button type="submit" class="button submit-button">Submit Application</button>
+      </form>
+      <p id="successMessage" class="success-message hidden">Thank you! Your application has been submitted.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
